@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ericabelson.com/research.html</loc>
-    <lastmod>2026-12-19T17:30:59.710Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ericabelson.com/index.html</loc>
-    <lastmod>2026-12-19T17:30:59.556Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ericabelson.com/resume.html</loc>
-    <lastmod>2026-12-19T17:30:59.710Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ericabelson.com/contact.html</loc>
-    <lastmod>2026-12-19T17:30:59.552Z</lastmod>
+    <loc>https://ericabelson.com/publications.html</loc>
+    <lastmod>2026-12-19T17:50:54.963Z</lastmod>
   </url>
   <url>
     <loc>https://ericabelson.com/pubs.html</loc>
-    <lastmod>2026-12-19T17:30:59.710Z</lastmod>
+    <lastmod>2026-12-19T17:50:54.963Z</lastmod>
   </url>
   <url>
-    <loc>https://ericabelson.com/publications.html</loc>
-    <lastmod>2026-12-19T17:30:59.710Z</lastmod>
+    <loc>https://ericabelson.com/research.html</loc>
+    <lastmod>2026-12-19T17:50:54.963Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ericabelson.com/contact.html</loc>
+    <lastmod>2026-12-19T17:50:54.822Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ericabelson.com/resume.html</loc>
+    <lastmod>2026-12-19T17:50:54.964Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ericabelson.com/index.html</loc>
+    <lastmod>2026-12-19T17:50:54.826Z</lastmod>
   </url>
 </urlset>
