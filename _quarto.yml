@@ -7,6 +7,7 @@ project:
     - cogat/
     - cogat2/
     - cogat3/
+    - cogat4/
 
 website:
   title: "Eric Abelson"
