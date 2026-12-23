@@ -8,6 +8,7 @@ project:
     - cogat2/
     - cogat3/
     - cogat4/
+    - cogat5/
     - cogat6/
 
 website:
